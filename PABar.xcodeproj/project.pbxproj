@@ -1,0 +1,416 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		12D3CBDEF82AB8CD3B8F672C /* MenuBarCaptureService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B903C9A22D980D73F2B1C0EC /* MenuBarCaptureService.swift */; };
+		36EBC6207CD8BC28A721D385 /* MenuBarHider.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB1A124A6FC7F881BCF3F57D /* MenuBarHider.swift */; };
+		53C104B74BD0BEE6C73A8F4E /* MenuWindowRelocator.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD5B4EA7AB14647630DB2BC5 /* MenuWindowRelocator.swift */; };
+		7A1BEB6699173F587591159E /* Color+Hex.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8D8B32C8BC038F80BD62F42 /* Color+Hex.swift */; };
+		81F63388EEABBD836BE14306 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FCDA24653EB273A0B4864657 /* Assets.xcassets */; };
+		908238B09768BEFA6F301F98 /* MenuBarItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F444C534246CE9B03B55A6E /* MenuBarItem.swift */; };
+		9EDC4D2B26840FC551914E02 /* MenuBarStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C62D15D524AF71FC8EE323EA /* MenuBarStore.swift */; };
+		A85214DA01B452CCEF7F6737 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5589B8587E0856F37D951346 /* AppDelegate.swift */; };
+		B1C2D3E4F5061728394A5B6C /* UpdateChecker.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A4B5C /* UpdateChecker.swift */; };
+		B15BA6CA8FED940CFBFC3571 /* PABarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE5E327946EE399DF4DA139B /* PABarApp.swift */; };
+		B7D9FD1161BF36FDD4565127 /* CapturedMenuBarItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3CB74C05609D3215BF57798 /* CapturedMenuBarItem.swift */; };
+		C32A243AA1E9A72777C717DB /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE20FED74D23E3509F8BAA24 /* SettingsView.swift */; };
+		D82E9EB0DE74DB728FE50B2A /* MenuBarPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF8888DD598150BBE5570705 /* MenuBarPanel.swift */; };
+		D82E9EB0DE74DB728FE50B2B /* PermissionGuideViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF8888DD598150BBE5570706 /* PermissionGuideViews.swift */; };
+		DA85227081FE48E04068D8C3 /* SecondMenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CED4F9AC825F4CD188903B9 /* SecondMenuBarView.swift */; };
+		E68722EA57487BE5D69064CC /* MenuBarSearchPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A03BE658BBB0BDCA15BF7C5 /* MenuBarSearchPanel.swift */; };
+		EFBF8285BB85A71D50383C16 /* MenuBarLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 307820AED28587C3605C138F /* MenuBarLayout.swift */; };
+		FB2C63FB4F4EF5B6750A60E0 /* MenuBarProxyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A965C26504A7809E9C9CD21C /* MenuBarProxyManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2106FD13B28A2306AC4EA93A /* PABar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PABar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		307820AED28587C3605C138F /* MenuBarLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarLayout.swift; sourceTree = "<group>"; };
+		3A03BE658BBB0BDCA15BF7C5 /* MenuBarSearchPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarSearchPanel.swift; sourceTree = "<group>"; };
+		5589B8587E0856F37D951346 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		5CED4F9AC825F4CD188903B9 /* SecondMenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecondMenuBarView.swift; sourceTree = "<group>"; };
+		5F444C534246CE9B03B55A6E /* MenuBarItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarItem.swift; sourceTree = "<group>"; };
+		A965C26504A7809E9C9CD21C /* MenuBarProxyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarProxyManager.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F60718293A4B5C /* UpdateChecker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpdateChecker.swift; sourceTree = "<group>"; };
+		B903C9A22D980D73F2B1C0EC /* MenuBarCaptureService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarCaptureService.swift; sourceTree = "<group>"; };
+		C62D15D524AF71FC8EE323EA /* MenuBarStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarStore.swift; sourceTree = "<group>"; };
+		CE20FED74D23E3509F8BAA24 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		CF8888DD598150BBE5570705 /* MenuBarPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarPanel.swift; sourceTree = "<group>"; };
+		CF8888DD598150BBE5570706 /* PermissionGuideViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionGuideViews.swift; sourceTree = "<group>"; };
+		D8D8B32C8BC038F80BD62F42 /* Color+Hex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Hex.swift"; sourceTree = "<group>"; };
+		DB1A124A6FC7F881BCF3F57D /* MenuBarHider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarHider.swift; sourceTree = "<group>"; };
+		EE5E327946EE399DF4DA139B /* PABarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PABarApp.swift; sourceTree = "<group>"; };
+		F3CB74C05609D3215BF57798 /* CapturedMenuBarItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CapturedMenuBarItem.swift; sourceTree = "<group>"; };
+		FCDA24653EB273A0B4864657 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FD5B4EA7AB14647630DB2BC5 /* MenuWindowRelocator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuWindowRelocator.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1DA327EA57584312B0E42E79 /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				C62D15D524AF71FC8EE323EA /* MenuBarStore.swift */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		38618060BECD73BB549B48C7 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F3CB74C05609D3215BF57798 /* CapturedMenuBarItem.swift */,
+				5F444C534246CE9B03B55A6E /* MenuBarItem.swift */,
+				307820AED28587C3605C138F /* MenuBarLayout.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		43A3A9ABB14A91F758FB8D45 /* PABar */ = {
+			isa = PBXGroup;
+			children = (
+				5589B8587E0856F37D951346 /* AppDelegate.swift */,
+				FCDA24653EB273A0B4864657 /* Assets.xcassets */,
+				EE5E327946EE399DF4DA139B /* PABarApp.swift */,
+				38618060BECD73BB549B48C7 /* Models */,
+				1DA327EA57584312B0E42E79 /* Store */,
+				CB46769D9CD4B9A32A66DCC6 /* System */,
+				BBB9017B6C69B53A9A16E585 /* Utilities */,
+				A811D79E997E6D794708464B /* Views */,
+			);
+			path = PABar;
+			sourceTree = "<group>";
+		};
+		631C33806736ECB31DA6A64B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2106FD13B28A2306AC4EA93A /* PABar.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A811D79E997E6D794708464B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				CF8888DD598150BBE5570705 /* MenuBarPanel.swift */,
+				CF8888DD598150BBE5570706 /* PermissionGuideViews.swift */,
+				3A03BE658BBB0BDCA15BF7C5 /* MenuBarSearchPanel.swift */,
+				5CED4F9AC825F4CD188903B9 /* SecondMenuBarView.swift */,
+				CE20FED74D23E3509F8BAA24 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		BBB9017B6C69B53A9A16E585 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				D8D8B32C8BC038F80BD62F42 /* Color+Hex.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		CB46769D9CD4B9A32A66DCC6 /* System */ = {
+			isa = PBXGroup;
+			children = (
+				B903C9A22D980D73F2B1C0EC /* MenuBarCaptureService.swift */,
+				DB1A124A6FC7F881BCF3F57D /* MenuBarHider.swift */,
+				A965C26504A7809E9C9CD21C /* MenuBarProxyManager.swift */,
+				FD5B4EA7AB14647630DB2BC5 /* MenuWindowRelocator.swift */,
+				A1B2C3D4E5F60718293A4B5C /* UpdateChecker.swift */,
+			);
+			path = System;
+			sourceTree = "<group>";
+		};
+		E49E762095E67877C9140DA1 = {
+			isa = PBXGroup;
+			children = (
+				43A3A9ABB14A91F758FB8D45 /* PABar */,
+				631C33806736ECB31DA6A64B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		33DA2853B234259AC4F72BB0 /* PABar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A44435565C4C542B5B21EC9C /* Build configuration list for PBXNativeTarget "PABar" */;
+			buildPhases = (
+				B344BE6B73EC5B960790D530 /* Sources */,
+				03681D7C5A4B18B07E953700 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PABar;
+			packageProductDependencies = (
+			);
+			productName = PABar;
+			productReference = 2106FD13B28A2306AC4EA93A /* PABar.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DC8DD05B5DF850C3AA151A2D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					33DA2853B234259AC4F72BB0 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = B62C2D706AAE53902A02FD27 /* Build configuration list for PBXProject "PABar" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = E49E762095E67877C9140DA1;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 631C33806736ECB31DA6A64B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				33DA2853B234259AC4F72BB0 /* PABar */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		03681D7C5A4B18B07E953700 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81F63388EEABBD836BE14306 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B344BE6B73EC5B960790D530 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A85214DA01B452CCEF7F6737 /* AppDelegate.swift in Sources */,
+				B7D9FD1161BF36FDD4565127 /* CapturedMenuBarItem.swift in Sources */,
+				7A1BEB6699173F587591159E /* Color+Hex.swift in Sources */,
+				12D3CBDEF82AB8CD3B8F672C /* MenuBarCaptureService.swift in Sources */,
+				36EBC6207CD8BC28A721D385 /* MenuBarHider.swift in Sources */,
+				908238B09768BEFA6F301F98 /* MenuBarItem.swift in Sources */,
+				EFBF8285BB85A71D50383C16 /* MenuBarLayout.swift in Sources */,
+				D82E9EB0DE74DB728FE50B2A /* MenuBarPanel.swift in Sources */,
+				D82E9EB0DE74DB728FE50B2B /* PermissionGuideViews.swift in Sources */,
+				FB2C63FB4F4EF5B6750A60E0 /* MenuBarProxyManager.swift in Sources */,
+				E68722EA57487BE5D69064CC /* MenuBarSearchPanel.swift in Sources */,
+				9EDC4D2B26840FC551914E02 /* MenuBarStore.swift in Sources */,
+				53C104B74BD0BEE6C73A8F4E /* MenuWindowRelocator.swift in Sources */,
+				B1C2D3E4F5061728394A5B6C /* UpdateChecker.swift in Sources */,
+				B15BA6CA8FED940CFBFC3571 /* PABarApp.swift in Sources */,
+				DA85227081FE48E04068D8C3 /* SecondMenuBarView.swift in Sources */,
+				C32A243AA1E9A72777C717DB /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1F84D928D9811FA56710B858 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "PABar Local Development";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PABar/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_NAME = PABar;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		2728D8B9BF8FA4911C19E7E3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "PABar Local Development";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 4;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.polarisatlas.pabar;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		45F6B43F698621AC04FBF95B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "PABar Local Development";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PABar/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_NAME = PABar;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		9894A002D2FA54994EF693E2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "PABar Local Development";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 4;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.polarisatlas.pabar;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A44435565C4C542B5B21EC9C /* Build configuration list for PBXNativeTarget "PABar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1F84D928D9811FA56710B858 /* Debug */,
+				45F6B43F698621AC04FBF95B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B62C2D706AAE53902A02FD27 /* Build configuration list for PBXProject "PABar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9894A002D2FA54994EF693E2 /* Debug */,
+				2728D8B9BF8FA4911C19E7E3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DC8DD05B5DF850C3AA151A2D /* Project object */;
+}

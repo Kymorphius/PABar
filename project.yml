@@ -1,0 +1,35 @@
+name: PABar
+options:
+  bundleIdPrefix: dev.polarisatlas
+  deploymentTarget:
+    macOS: "14.0"
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    PRODUCT_BUNDLE_IDENTIFIER: dev.polarisatlas.pabar
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "4"
+    CODE_SIGN_IDENTITY: "PABar Local Development"
+    CODE_SIGN_STYLE: Manual
+targets:
+  PABar:
+    type: application
+    platform: macOS
+    sources:
+      - path: PABar
+        excludes:
+          - Info.plist
+    settings:
+      base:
+        PRODUCT_NAME: PABar
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: PABar/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+      configs:
+        Debug:
+          CODE_SIGN_IDENTITY: "PABar Local Development"
+          CODE_SIGN_STYLE: Manual
+        Release:
+          CODE_SIGN_IDENTITY: "PABar Local Development"
+          CODE_SIGN_STYLE: Manual
